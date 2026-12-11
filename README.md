@@ -8,7 +8,7 @@ I build modern, responsive, and user-focused web applications with a strong focu
 
 [![GitHub](https://img.shields.io/badge/GitHub-zubairaliweb-181717?style=for-the-badge&logo=github)](https://github.com/zubairaliweb)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Zubair_Ali-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](www.linkedin.com/in/zubair-ali-web-developer)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Live-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://zubair-portfolio-5u1o.vercel.app/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Live-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://zubair-portfolio-website-chi.vercel.app/)
 
 </div>
 
